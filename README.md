@@ -1,4 +1,6 @@
 # embark-region
+WARNING! This is an early prototype, and is buggy. You probably shouldn't try to use this version. :)
+
 DFHack Lua script that names the world region under your cursor on the embark screen, including regions too small for legends mode to list.
 
 Tested with Dwarf Fortress v53.15
